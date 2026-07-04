@@ -88,9 +88,9 @@ Powered  : Curiosity · Creativity · Late-night coding sessions
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=sajalchaulagain&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1B2A&title_color=00B4D8&icon_color=F4A261&text_color=B0C4D8&ring_color=C0392B" height="180"/>
+<!-- <img src="https://github-readme-stats.vercel.app/api?username=sajalchaulagain&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1B2A&title_color=00B4D8&icon_color=F4A261&text_color=B0C4D8&ring_color=C0392B" height="180"/> -->
 &nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajalchaulagain&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1B2A&title_color=00B4D8&text_color=B0C4D8" height="180"/>
+<!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajalchaulagain&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1B2A&title_color=00B4D8&text_color=B0C4D8" height="180"/> -->
 
 <br/><br/>
 
