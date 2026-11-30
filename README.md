@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&repeat=true&width=700&height=50&lines=Hey%2C+I'm+Sajal+%F0%9F%91%8B;BIT+Student+%7C+Developer+in+Progress;Building+Things+That+Actually+Work;Exploring+AI%2C+Web+%26+Emerging+Tech;From+Curiosity+to+Creation+%F0%9F%9A%80" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&repeat=true&width=700&height=50&lines=Hey%2C+I'm+Sajal+%F0%9F%91%8B;IT+Student+%7C+Developer+in+Progress;Building+Things+That+Actually+Work;Exploring+AI%2C+Web+%26+Emerging+Tech;From+Curiosity+to+Creation+%F0%9F%9A%80" alt="Typing introduction" />
 
 <br/>
 
