@@ -19,7 +19,7 @@
 
 **Turning ideas into projects, one experiment at a time.**
 
-📍 Nepal &nbsp; | &nbsp; 🎓 BIT Student &nbsp; | &nbsp; 💻 Developer in Progress
+📍 Nepal &nbsp; | &nbsp; 🎓 IT Student &nbsp; | &nbsp; 💻 Developer in Progress
 
 </div>
 
